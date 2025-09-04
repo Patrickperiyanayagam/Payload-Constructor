@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* You can still add your own base styles here if needed */
+body {
+  /* For example, to ensure a dark background by default */
+  @apply bg-gray-950 text-white;
+}
